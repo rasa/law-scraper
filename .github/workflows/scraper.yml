@@ -67,7 +67,7 @@ jobs:
           # - '3.15'
     steps:
       - name: RUN apt install tidy wkhtmltopdf xvfb (via awalsh128/cache-apt-pkgs-action)
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: chromedriver tidy wkhtmltopdf xvfb
           version: 1.2
